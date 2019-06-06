@@ -9,4 +9,4 @@ Nun kann über `Einstellungen > Analyzer IP überschreiben` eine alternative URL
 
 Es ist wahrscheinlich, dass der Browser das Abrufen der Daten blockiert da die ESP-API nicht unter einer verschlüsselten Verbindung angeboten wird. Hierzu muss im Browser das Laden explizit erlaubt werden. Stichwort ist  `Allow mixed content`:
 
-**TODO: Insert image**
+[[https://github.com/jp112sdl/AskSinAnalyzer/blob/master/Images/Mixed-Content_Chrome.png|alt=Mixed-Content Chrome]]
