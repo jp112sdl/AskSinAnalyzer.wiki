@@ -1,0 +1,3 @@
+1️⃣ Auf den AskSinSniffer ist der Sketch [AskSinSniffer328P](https://github.com/jp112sdl/AskSinAnalyzer/blob/master/AskSinSniffer328P/AskSinSniffer328P.ino) zu installieren.
+
+2️⃣ Auf den AskSinAnalyzer sind entsprechend des [Verzeichnisses](https://github.com/jp112sdl/AskSinAnalyzer/tree/master/AskSinAnalyzerESP32) alle Dateien in einem Verzeichnis belassen, zu kompilieren und dann auf den ESP32 zu laden.
