@@ -15,7 +15,7 @@ ausgeben zu lassen.
 
 ▶️ Auf einem (optionalen) TFT-Display sind immer die letzten 5 (Lang-Ausgabe) oder 15 (Kurz-Ausgabe) Telegramme ersichtlich.
 
-▶️ Besteht eine WLAN-Verbindung, so kann man sich die Inhalte im Browser, optisch gut aufbereitet, anschauen.
+▶️ Besteht eine WLAN-Verbindung, so kann man sich die Inhalte im Browser, optisch gut aufbereitet, [anschauen](WebUI).
 
 ▶️ Die dekodierten Informationen werden auf einer (optionalen) SD-Karte in Form einer CSV-Datei gespeichert. Ist die SD nicht vorhanden, wird die CSV Datei im (stark begrenzten) SPI Flash File System des ESP32 abgelegt.
 Die CSV lässt sich über einen Browser herunterladen.
