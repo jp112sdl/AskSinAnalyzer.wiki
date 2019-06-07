@@ -1,5 +1,5 @@
 # Willkommen im AskSinAnalyzer Wiki!
-### Ein Funktelegramm-Dekodierer für den Einsatz in HomeMatic Umgebungen _(nur HmRF - **kein** HmIP!)_
+### Der Funktelegramm-Dekodierer für den Einsatz in HomeMatic Umgebungen _(nur HmRF - **kein** HmIP!)_
 
 Was er alles kann, seht ihr in der [Funktionsübersicht](Funktionsübersicht).
 
