@@ -5,7 +5,33 @@ Mit dem AskSinAnalyzer ist es möglich, Funktelegramme zu dekodieren und
 - die Nachrichtenlänge
 - den Nachrichten-Counter
 - den Nachrichten-Typ
-- die gesetzten Kommunikations-Flags 
+  - `DEVINFO`
+  - `CONFIG`
+  - `RESPONSE`
+  - `RESPONSE_AES`
+  - `KEY_EXCHANGE`
+  - `INFO`
+  - `ACTION`
+  - `HAVE_DATA`
+  - `SWITCH_EVENT`
+  - `TIMESTAMP`
+  - `REMOTE_EVENT`
+  - `SENSOR_EVENT`
+  - `SENSOR_DATA`
+  - `CLIMATE_EVENT`
+  - `CLIMATECTRL_EVENT`
+  - `POWER_EVENT`
+  - `POWER_EVENT_CYCLIC`
+  - `WEATHER_EVENT`
+- die gesetzten Kommunikations-Flags
+  - `WKUP`
+  - `WKMEUP`
+  - `BCAST`
+  - `BURST`
+  - `BIDI`
+  - `RPTED` 
+  - `RPTEN`
+
 
 ausgeben zu lassen.
 
