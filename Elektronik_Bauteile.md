@@ -6,7 +6,7 @@ Bauteile:
 - 1x CC1101 868MHz Funkmodul
 - _(optional)_ 1x Widerstand 330 Ohm und 1x LED _, sofern man sich den Empfang eines Telegramms optisch anzeigen lassen möchte_
 
-2️⃣ AskSinAnalyzer, der die eigentliche Programmlogik enthält
+2️⃣ AskSinAnalyzer, der die eigentliche Programmlogik enthält.<br/>
 Bauteile:
 - 1x ESP32 Board
 - 1x TFT Display mit ILI9341 Display inkl. SD Card Reader
