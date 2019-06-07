@@ -9,4 +9,5 @@
   - [Code](Code)
 - HomeMatic
   - [Unterstützungsprogramm](CCU_Unterstützung) zur Adressauflösung einrichten
+- [WLAN] einrichten
 - [WebUI](WebUI)
