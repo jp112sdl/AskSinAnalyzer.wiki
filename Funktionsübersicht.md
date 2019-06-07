@@ -13,7 +13,7 @@ ausgeben zu lassen.
 
 ▶️ Das Gerät lässt sich auch komplett offline (ohne WLAN-Verbindung) nutzen. _(Dann jedoch ohne die eben genannte Adressumwandlung.)_
 
-▶️ Auf einem (optionalen) TFT-Display sind immer die letzten 5 (Lang-Ausgabe) oder 15 (Kurz-Ausgabe) Telegramm ersichtlich.
+▶️ Auf einem (optionalen) TFT-Display sind immer die letzten 5 (Lang-Ausgabe) oder 15 (Kurz-Ausgabe) Telegramme ersichtlich.
 
 ▶️ Besteht eine WLAN-Verbindung, so kann man sich die Inhalte im Browser, optisch gut aufbereitet, anschauen.
 
