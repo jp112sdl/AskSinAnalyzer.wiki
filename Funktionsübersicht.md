@@ -9,7 +9,7 @@ Mit dem AskSinAnalyzer ist es möglich, Funktelegramme zu dekodieren und
 
 ausgeben zu lassen.
 
-▶️ Weiterhin besteht die Möglichkeit, statt der Geräteadressen (3 Bytes, Hexadezimal), die entsprechende 10-stellige Seriennummer, wie man sie in der CCU angezeigt bekommt, ausgeben zu lassen.
+▶️ Weiterhin besteht die Möglichkeit, statt der Geräteadresse (3 Bytes, Hexadezimal), die entsprechende 10-stellige Seriennummer, wie man sie in der CCU angezeigt bekommt, ausgeben zu lassen.
 
 ▶️ Das Gerät lässt sich auch komplett offline (ohne WLAN-Verbindung) nutzen. _(Dann jedoch ohne die eben genannte Adressumwandlung.)_
 
