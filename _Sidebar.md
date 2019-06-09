@@ -10,4 +10,6 @@
 - HomeMatic
   - [Unterstützungsprogramm](CCU_Unterstützung) zur Adressauflösung einrichten
 - [WLAN](WLAN) einrichten
-- [WebUI](WebUI)
+- [Info-Screen](Infoscreen) anzeigen
+- Webzugriff
+  - [WebUI](WebUI)
