@@ -1,4 +1,4 @@
-Wird das Gerät bei **gedrückt gehaltenem Taster (T1)** gestartet, leuchtet die LED dauerhaft.<br/><br/>
+Wird das Gerät bei **gedrückt gehaltenem Taster (T1)** gestartet, leuchtet die **gelbe LED2** dauerhaft.<br/><br/>
 Der AP-Modus ist jetzt aktiv.
 Es ist nun am Handy/Notebook nach WLANs in der Umgebung zu suchen und sich mit dem `AskSinAnalyzer-AP` zu verbinden.<br/>
 ![apname](https://github.com/jp112sdl/AskSinAnalyzer/blob/master/Images/apmode-name.png)<br/><br/>
