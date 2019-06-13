@@ -11,3 +11,7 @@
 - Adafruit_GFX.h
 - Adafruit_ILI9341.h
 - U8g2_for_Adafruit_GFX.h
+
+Boardeinstellungen:
+
+![Settings](https://homematic-forum.de/forum/download/file.php?id=61475&mode=view)
