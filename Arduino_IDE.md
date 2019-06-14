@@ -18,6 +18,8 @@ avrdude  -patmega328p -carduino -P/dev/ttyUSB0 -b57600 -D -Uflash:w:AskSinSniffe
   - [Adafruit_ILI9341](https://github.com/adafruit/Adafruit_ILI9341)
   - [U8g2_for_Adafruit_GFX](https://github.com/olikraus/U8g2_for_Adafruit_GFX)
 
+Soll kein Display verwendet werden, ist [Zeile 9](https://github.com/jp112sdl/AskSinAnalyzer/blob/master/AskSinAnalyzerESP32/AskSinAnalyzerESP32.ino#L9) in der `AskSinAnalyzerESP32.ino` auszukommentieren.
+
 Boardeinstellungen:
 
 ![Settings](https://homematic-forum.de/forum/download/file.php?id=61475&mode=view)
