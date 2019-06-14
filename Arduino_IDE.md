@@ -13,7 +13,6 @@ avrdude  -patmega328p -carduino -P/dev/ttyUSB0 -b57600 -D -Uflash:w:AskSinSniffe
 - [ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
 - [TimeLib](https://github.com/PaulStoffregen/Time)
 - [ArduinoJson](https://arduinojson.org)
-- SD.h
 - Adafruit_GFX.h
 - Adafruit_ILI9341.h
 - U8g2_for_Adafruit_GFX.h
