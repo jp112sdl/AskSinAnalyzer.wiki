@@ -7,6 +7,7 @@
 - Software
   - [Arduino IDE](Arduino_IDE)
   - [Code](Code)
+  - [Debugging](Debugging)
 - HomeMatic
   - [Unterstützungsprogramm](CCU_Unterstützung) zur Adressauflösung einrichten
 - [WLAN](WLAN) einrichten
