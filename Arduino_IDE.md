@@ -13,6 +13,7 @@ avrdude  -patmega328p -carduino -P/dev/ttyUSB0 -b57600 -D -Uflash:w:AskSinSniffe
 - [ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
 - [TimeLib](https://github.com/PaulStoffregen/Time)
 - [ArduinoJson](https://arduinojson.org)
+- [ESP32httpUpdate](https://github.com/suculent/esp32-http-update)
 - Nur bei Verwendung mit Display notwendig:
   - [Adafruit_GFX](https://github.com/adafruit/Adafruit-GFX-Library)
   - [Adafruit_ILI9341](https://github.com/adafruit/Adafruit_ILI9341)
