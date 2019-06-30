@@ -11,6 +11,7 @@ avrdude  -patmega328p -carduino -P/dev/ttyUSB0 -b57600 -D -Uflash:w:AskSinSniffe
 
 2️⃣ Für den AskSinSniffer (ESP32) sind folgende Bibliotheken zu installieren:<br/>
 - [ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
+  - benötigt zusätzlich [AsyncTCP](https://github.com/me-no-dev/AsyncTCP)
 - [TimeLib](https://github.com/PaulStoffregen/Time)
 - [ArduinoJson](https://arduinojson.org)
 - [ESP32httpUpdate](https://github.com/suculent/esp32-http-update)
