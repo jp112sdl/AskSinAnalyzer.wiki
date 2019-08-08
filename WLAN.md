@@ -14,3 +14,5 @@ Folgende Angaben sind dabei zu tätigen:
 - **SV Analyze Input** = Name der Input-Systemvariable (in meinem Beispiel `Analyzer_Input`)
 - **SV Analyze Output** = Name der Output-Systemvariable (in meinem Beispiel `Analyzer_Output`)
 - **_IP-Adressse / Netzmaske / Gateway_** sind optional und nur auszufüllen, wenn der AskSinAnalyzer eine **statische IP** bekommen soll.
+
+Anschließend kann die [[WebUI|WebUI]] aufgerufen werden
