@@ -1,6 +1,6 @@
 # WebUI
 
-## Zugriffz
+## Zugriff
 
 ### mDNS
 
