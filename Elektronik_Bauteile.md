@@ -13,3 +13,5 @@ Bauteile:
 - 1x Taster
 - 1x Widerstand 330 Ohm und 1x LED
 - 3x Mikro-Schalter
+
+:point_right: Von [stan32](https://github.com/stan23) gibt es eine [Platine](https://github.com/stan23/myPCBs/tree/master/AskSinAnalyzer)
