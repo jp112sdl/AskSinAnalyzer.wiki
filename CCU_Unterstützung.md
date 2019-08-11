@@ -1,20 +1,15 @@
-Um die Umwandlung Adresse->Seriennummer nutzen zu können, benötigt man auf der CCU<br/>
-- **2 Systemvariablen vom Typ "Zeichenkette"**:<br/>
-![webuisv](https://raw.githubusercontent.com/jp112sdl/AskSinAnalyzer/master/Images/CCU_SV.png)
+Um die Umwandlung _Adresse->Seriennummer(->Gerätename)_ nutzen zu können, muss auf der CCU ein Skript ausgeführt werden.</br>
 
-- ein neues **Programm**, mit folgendem Aufbau:
-![webuiprog](https://raw.githubusercontent.com/jp112sdl/AskSinAnalyzer/master/Images/CCU_Programm.png)
-_Achtung: 'bei Aktualisierung auslösen' und 'Aktivität: SONST' (DANN bleibt leer) !_
+**Zum Skript gehts [>>>hier<<<](https://raw.githubusercontent.com/jp112sdl/AskSinAnalyzer/master/additional/ccu_create_devlist.txt)**
+
+Es empfiehlt sich, das Skript zeitgesteuert ausführen zu lassen, damit Veränderungen am Gerätebestand (ab-/anlernen) in der SV erfasst werden.
+
+![ccusv](https://github.com/jp112sdl/AskSinAnalyzer/blob/master/Images/CCU_Programm.png)
 
 
-Das Skript:
-```
-string SV_Input  = "Analyzer_Input";
-string SV_Output = "Analyzer_Output";
-string stderr;
-string stdout;
-string addr = dom.GetObject(SV_Input).Value();
-string cmd = "cd /etc/config/rfd;grep -i \"\\" address=\\"0x"#addr#"\\"\" *.dev|awk -F\".\" '{print $1}'";
-system.Exec(cmd, &stdout, &stderr);
-dom.GetObject(SV_Output).State(addr#","#stdout);
-```
+Dabei wird **automatisch** die Systemvariable `AskSinAnalyzerDevList` angelegt.
+![ccusv](https://github.com/jp112sdl/AskSinAnalyzer/blob/master/Images/CCU_SV.png)
+
+Sie ist standardmäßig "nicht sichtbar" und taucht somit nicht unter "Status und Bedienung"->"Systemvariablen" auf.
+
+_In dieser SV sind alle physischen Geräteadressen, Seriennummern und Namen JSON-formatiert hinterlegt._
