@@ -7,8 +7,7 @@
 Der ESP implementiert das mDNS Protokoll, je nach lokaler Umgebung (Router etc) kann man ihn direkt über den Hostname (default: `asksinanalyzer`) aufrufen: 
 * [http://asksinanalyzer](http://asksinanalyzer)
 * [http://asksinanalyzer.local](http://asksinanalyzer.local)
-* [http://asksinanalyzer.speedport](http://asksinanalyzer.speedport)https://github.com/jp112sdl/AskSinAnalyzer/wiki/WebUI#zugriffz
-
+* [http://asksinanalyzer.speedport](http://asksinanalyzer.speedport)
 ### IP
 Per default holt sich der ESP eine IP per DHCP aus dem lokalen Netz. Diese wird auch im seriellen Monitor ausgegeben oder kann oft aus der _Geräteliste_ des Routers ermittelt werden.
 
