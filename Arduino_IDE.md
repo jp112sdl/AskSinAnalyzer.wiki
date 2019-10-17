@@ -3,11 +3,6 @@
 - Low-Power
 - EnableInterrupt
 
-Man kann die HEX-Datei mit avrdude direkt flashen 
-```
-avrdude  -patmega328p -carduino -P/dev/ttyUSB0 -b57600 -D -Uflash:w:AskSinSniffer328P.hex:i
-```
-
 
 2️⃣ Für den AskSinSniffer (ESP32) sind folgende Bibliotheken zu installieren:<br/>
 - [ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
