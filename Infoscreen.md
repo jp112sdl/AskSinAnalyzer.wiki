@@ -1,6 +1,6 @@
 Wird im Normalbetrieb der **Taster (T1)** gedrückt, so wird zwischen den verschiedenen Anzeigen auf dem TFT-Display durchgeschaltet: 
 * Übersicht der empfangenen Telegramme (je nach Stellung von DIP1 und DIP3 mit mehr Details bzw. Linien)
-* RSSI-Level (je nach Stellung von DIP4 zeigt die Wasserstandsanzeige links nur die Telegramme oder auch das Rauschen an)
+* RSSI-Level (je nach Stellung von DIP4 zeigt die Wasserstandsanzeige links nur das Rauschen oder auch die Telegramme an)
 * Histogramm
 * Statusinformationen und die aktuelle Konfiguration
 
