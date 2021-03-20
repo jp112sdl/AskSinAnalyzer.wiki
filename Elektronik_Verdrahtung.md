@@ -8,4 +8,4 @@ Der Schaltplan kann auch als [Fritzing-Datei heruntergeladen](https://raw.github
 - SW1 _(GPIO12)_ = LOW: detaillierte Displayanzeige, HIGH: einfache Displayanzeige<br/>
 - SW2 _(GPIO14)_ = LOW: Online-Modus, HIGH: Offline-Modus<br/>
 - SW3 _(GPIO13)_ = LOW: zeige Linien zwischen Telegrammen, HIGH: keine Linien<br/>
-- SW4 _(GPIO4)_ = LOW: RSSI-Wasserstand für Rauschen und Telegramme, HIGH: nur für Telegramme
+- SW4 _(GPIO4)_ = LOW: RSSI-Wasserstand für Rauschen und Telegramme, HIGH: nur für Rauschen
