@@ -7,11 +7,9 @@
 2️⃣ Für den AskSinSniffer (ESP32) sind folgende Bibliotheken zu installieren:<br/>
 - [ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
   - benötigt zusätzlich [AsyncTCP](https://github.com/me-no-dev/AsyncTCP)
-  - Achtung :heavy_exclamation_mark: unbedingt den WDT deaktivieren.
-  `#define CONFIG_ASYNC_TCP_USE_WDT 1` auf `0` ändern
 - [TimeLib](https://github.com/PaulStoffregen/Time)
 - [ArduinoJson](https://arduinojson.org)
-- [ESP32httpUpdate](https://github.com/suculent/esp32-http-update)
+- [AsyncElegantOTA](https://github.com/ayushsharma82/AsyncElegantOTA)
 - Nur bei Verwendung mit Display notwendig:
   - [Adafruit_GFX](https://github.com/adafruit/Adafruit-GFX-Library)
   - [Adafruit_ILI9341](https://github.com/adafruit/Adafruit_ILI9341)
