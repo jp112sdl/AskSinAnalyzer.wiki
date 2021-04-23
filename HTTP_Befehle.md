@@ -8,7 +8,6 @@
 | `/setConfig` | Setzt einen Parameter neu | POST |
 | `/getConfig` | Gibt die Systemdaten im JSON Format aus | GET |
 | `/getAskSinAnalyzerDevListJSON` | holt die Geräteliste von der CCU, aktualisiert sie auf dem ESP und gibt sie aus | GET |
-| `/httpupdate?url=...` | Lädt eine Firmwaredatei von `url` und führt ein Update durch | GET |
 | `/download?filename=yyyymmdd.csv` | Lädt die CSV Datei vom DD.MM.YYYY herunter | GET |
 
 
