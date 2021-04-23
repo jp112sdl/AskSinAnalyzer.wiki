@@ -7,6 +7,7 @@
 2️⃣ Für den AskSinSniffer (ESP32) sind folgende Bibliotheken zu installieren:<br/>
 - [ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
   - benötigt zusätzlich [AsyncTCP](https://github.com/me-no-dev/AsyncTCP)
+    - Commit [ff5c8bs](https://github.com/me-no-dev/AsyncTCP/tree/ff5c8b201db9cf9cea0d62e42d6c1a62dbd4b53d) verwenden!
 - [TimeLib](https://github.com/PaulStoffregen/Time)
 - [ArduinoJson](https://arduinojson.org)
 - [AsyncElegantOTA](https://github.com/ayushsharma82/AsyncElegantOTA)
